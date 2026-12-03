@@ -7044,7 +7044,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2350f87cc35c800902c8e40ebe288f679c2d4823-96x96.jpg?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4e5299247070c0b2e5589417991ad9f5b2349ebd.mp4?accountingTag=WR",
           "nameZh": "秘奥义！慈悲度魂落",
-          "cooldown": [110,100,90],
+          "cooldown": [120,110,100],
           "cost": null
         }
       ]
