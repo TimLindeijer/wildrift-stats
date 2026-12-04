@@ -8548,13 +8548,72 @@
     },
     {
       "heroId": 10145,
-      "page": null,
+      "page": "reksai",
       "abilities": [
-        {"slot":"passive","name":null,"description":[],"icon":null,"video":null,"nameZh":"艾克塞之怒","cooldown":null,"cost":null},
-        {"slot":"1","name":null,"description":[],"icon":null,"video":null,"nameZh":"女王之怒","cooldown":[4,3,3,2],"cost":null},
-        {"slot":"2","name":null,"description":[],"icon":null,"video":null,"nameZh":"遁地","cooldown":[4,4,4,4],"cost":null},
-        {"slot":"3","name":null,"description":[],"icon":null,"video":null,"nameZh":"狂野之噬","cooldown":[6,6,6,6],"cost":null},
-        {"slot":"ultimate","name":null,"description":[],"icon":null,"video":null,"nameZh":"虚空猛冲","cooldown":[70,60,50],"cost":null}
+        {
+          "slot": "passive",
+          "name": "FURY OF THE XER’SAI",
+          "description": [
+            "Rek’Sai’s basic attacks and ability hits generate Fury. When Burrowed, Rek’Sai consumes Fury over a few seconds to heal for a percentage of her maximum health."
+          ],
+          "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3ae6f1965381a10ac662ad8152b39079cef51f7c-256x256.png?accountingTag=WR",
+          "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/43ee260ce2253fa7299e685f6d6dd2e9598db65f.mp4?accountingTag=WR",
+          "nameZh": "艾克塞之怒",
+          "cooldown": null,
+          "cost": null
+        },
+        {
+          "slot": "1",
+          "name": "Queen’s Wrath / Prey Seeker",
+          "description": [
+            "For a brief period, Rek’Sai’s next attacks gain bonus attack speed and bonus physical damage. If Rek’Sai completes an attack, the duration is refreshed.",
+            "While Burrowed: Rek’Sai fires a Void bolt in target direction that detonates on the first enemy hit, dealing magic damage to nearby enemies and revealing them for a few seconds. If this ability hits a champion, it generates Fury."
+          ],
+          "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e6bca38be386e26546935576e7290078210c911-64x64.png?accountingTag=WR",
+          "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4d0cbf1ebfc9dfdc7c2d9ec9f259a2e55cc0ff61.mp4?accountingTag=WR",
+          "nameZh": "女王之怒",
+          "cooldown": [4,3,3,2],
+          "cost": null
+        },
+        {
+          "slot": "2",
+          "name": "BURROW / UNBURROW",
+          "description": [
+            "Rek’Sai burrows into the ground, gaining new abilities and increased move speed. She cannot use basic attacks and her vision range is reduced, but she detects nearby enemies by a tremor sense, which shows their movement as rings on the ground.",
+            "While Burrowed: Rek’Sai can activate the ability again to unburrow, knocking up and damaging nearby enemies."
+          ],
+          "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/40d8ebcabd9243fb22b1c76020bebe9fd9bf7a5f-256x256.png?accountingTag=WR",
+          "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6931fb8fdb59911bb1a3ecec0925011b3032966d.mp4?accountingTag=WR",
+          "nameZh": "遁地",
+          "cooldown": [4,4,4,4],
+          "cost": null
+        },
+        {
+          "slot": "3",
+          "name": "FURIOUS BITE / TUNNEL",
+          "description": [
+            "Rek’Sai savagely bites a target, dealing physical damage by default, and true damage at max Fury.",
+            "While Burrowed: Rek’Sai surges forward to create a long-lasting traversable tunnel that she can re-use as long as it remains."
+          ],
+          "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d34176bb564b34df91e45cbc3074f8b3e739cc52-256x256.png?accountingTag=WR",
+          "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c50161bcca4224513bba947e58aa1b30764ad496.mp4?accountingTag=WR",
+          "nameZh": "狂野之噬",
+          "cooldown": [6,6,6,6],
+          "cost": null
+        },
+        {
+          "slot": "ultimate",
+          "name": "VOID RUSH",
+          "description": [
+            "Ult",
+            "Rek'Sai passively marks enemy champions she damages for a few seconds. Upon activating Void Rush, she vanishes deep into the ground and becomes untargetable. A moment later, she emerges near her prey, lunges, and slashes them, dealing physical damage along with a percentage of the target’s maximum health."
+          ],
+          "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9310fb53e548ac80043d388c3ef6d07378f88456-64x64.png?accountingTag=WR",
+          "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e921f0fbb29a7d4256970c759b9df3e5ac161b0c.mp4?accountingTag=WR",
+          "nameZh": "虚空猛冲",
+          "cooldown": [70,60,50],
+          "cost": null
+        }
       ]
     },
     {
