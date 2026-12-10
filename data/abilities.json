@@ -7590,7 +7590,9 @@
         {
           "slot": "3",
           "name": "CH-2 ELECTRON STORM GRENADE",
-          "description": ["Heimerdinger fires long-range rockets that converge on his cursor."],
+          "description": [
+            "Heimerdinger lobs a grenade at a location, dealing damage to enemy units, as well as stunning anyone directly hit and slowing surrounding units."
+          ],
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/d399be64c3d6fe833038842e70f18bcfd16dfcc8-256x256.png?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ce4c92979bd902078f401ca5a12279aba00259b0.mp4?accountingTag=WR",
           "nameZh": "CH-2电子风暴手雷",
