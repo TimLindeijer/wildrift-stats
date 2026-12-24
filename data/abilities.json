@@ -894,7 +894,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/65261c0970d87df3224b81af3fb86e8cb3881ede-96x96.jpg?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/34b893041ed9ae6481b68a99edb3732d9bae2f77.mp4?accountingTag=WR",
           "nameZh": "嗜血杀戮",
-          "cooldown": [12],
+          "cooldown": [10],
           "cost": null
         },
         {
@@ -2089,7 +2089,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6e1fbd7f2a3645a9f585c3147d230e1db70adc6b-96x96.jpg?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/4fcf744b5d24ccf203aa90eeaa5e8f7b4e985d85.mp4?accountingTag=WR",
           "nameZh": "清籁穿云",
-          "cooldown": [11,9,7,5],
+          "cooldown": [9,8,7,6],
           "cost": {"type":"mana","values":[60,60,60,60]}
         },
         {
@@ -2915,7 +2915,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/04691a85d70982200321fd44dd191cf959899e7c-96x96.jpg?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/a4c8d570bb5fef380327fb976307e4e05a4045af.mp4?accountingTag=WR",
           "nameZh": "帮忙，皮克斯！",
-          "cooldown": [10,10,10,10],
+          "cooldown": [10,9,9,8],
           "cost": {"type":"mana","values":[60,70,80,90]}
         },
         {
@@ -5289,7 +5289,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/c9f260d44a280e70651cf98b598483ee6649598b-96x96.jpg?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/3a8482faf0b5543ca2a9d0de804f561e9645b085.mp4?accountingTag=WR",
           "nameZh": "撕裂之潮",
-          "cooldown": [10,9,9,8],
+          "cooldown": [8,7,6,5],
           "cost": {"type":"mana","values":[30,40,50,60]}
         },
         {
@@ -5771,7 +5771,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/bcbb01c79f2aa5ce06229c43932172f97cd1c06a-96x96.jpg?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/5925a902f6f12b8d8dc6a0d0f31f9f9404ac1c49.mp4?accountingTag=WR",
           "nameZh": "利刃冲击",
-          "cooldown": [9,8,7,6],
+          "cooldown": [8,7,6,5],
           "cost": {"type":"mana","values":[20,20,20,20]}
         },
         {
@@ -6021,7 +6021,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/983025d2de4dc48b591a826e162be27c1212ad7c-96x96.jpg?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data/ff1783dbe92d692a6700985edc3e082da5d9e737.mp4?accountingTag=WR",
           "nameZh": "精华跃动",
-          "cooldown": [10,10,10,10],
+          "cooldown": [7,7,7,7],
           "cost": {"type":"mana","values":[50,50,50,50]}
         },
         {
@@ -8270,7 +8270,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/50cba9719ad8cf7d30d5e56f8593fdf3e6f237db-512x512.png?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/3654012f7d6f238e34d06da60b20fee4e6878e9e.mp4?accountingTag=WR",
           "nameZh": "阿嚏！",
-          "cooldown": [12,11,10,9],
+          "cooldown": [13,12,11,10],
           "cost": {"type":"mana","values":[50,55,60,65]}
         },
         {
@@ -8283,7 +8283,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9a4d780c2faa097cad4b3f6779655390df9b3d44-512x512.png?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/da5fd189a35a586561e3675d2ad17b15965bec6c.mp4?accountingTag=WR",
           "nameZh": "扑棱，扑棱，扑棱！",
-          "cooldown": [18,16,14,12],
+          "cooldown": [22,19,16,13],
           "cost": {"type":"mana","values":[65,65,65,65]}
         },
         {
@@ -8574,7 +8574,7 @@
           "icon": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8e6bca38be386e26546935576e7290078210c911-64x64.png?accountingTag=WR",
           "video": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4d0cbf1ebfc9dfdc7c2d9ec9f259a2e55cc0ff61.mp4?accountingTag=WR",
           "nameZh": "女王之怒",
-          "cooldown": [4,3,3,2],
+          "cooldown": [3,3,2,2],
           "cost": null
         },
         {
